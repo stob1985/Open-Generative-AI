@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mcpmarket-me": {
+      "url": "https://link.mcpmarket.com/attilastob/toolkits/me/mcp",
+      "headers": {
+        "Authorization": "Bearer sk_user_2_C2FCbB6nyrx4RS9M6peJfNC8wTvSYx"
+      }
+    }
+  }
+}
